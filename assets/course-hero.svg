@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">ETC00085 Sensors and Measurement Laboratory</title>
+  <desc id="desc">Academic laboratory portfolio banner covering measurement circuits, sensors and Arduino analysis.</desc>
+  <rect width="1200" height="360" rx="24" fill="#111827"/>
+  <rect x="46" y="44" width="8" height="272" rx="4" fill="#38bdf8"/>
+  <text x="86" y="94" fill="#94a3b8" font-family="Arial, Helvetica, sans-serif" font-size="23" letter-spacing="3">ETC00085</text>
+  <text x="86" y="151" fill="#f8fafc" font-family="Arial, Helvetica, sans-serif" font-size="43" font-weight="700">Sensors and Measurement</text>
+  <text x="86" y="201" fill="#f8fafc" font-family="Arial, Helvetica, sans-serif" font-size="43" font-weight="700">Laboratory</text>
+  <text x="86" y="249" fill="#cbd5e1" font-family="Arial, Helvetica, sans-serif" font-size="20">Nine public report editions | Arduino source | measurement evidence</text>
+  <rect x="756" y="64" width="180" height="104" rx="16" fill="#1e293b" stroke="#38bdf8"/>
+  <text x="846" y="108" text-anchor="middle" fill="#bae6fd" font-family="Arial, Helvetica, sans-serif" font-size="17">ANALOG</text>
+  <text x="846" y="139" text-anchor="middle" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700">VOM + LM317</text>
+  <rect x="958" y="64" width="180" height="104" rx="16" fill="#1e293b" stroke="#a78bfa"/>
+  <text x="1048" y="108" text-anchor="middle" fill="#ddd6fe" font-family="Arial, Helvetica, sans-serif" font-size="17">OPTICAL</text>
+  <text x="1048" y="139" text-anchor="middle" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700">LDR + BJT</text>
+  <rect x="756" y="192" width="180" height="104" rx="16" fill="#1e293b" stroke="#34d399"/>
+  <text x="846" y="236" text-anchor="middle" fill="#a7f3d0" font-family="Arial, Helvetica, sans-serif" font-size="17">CURRENT</text>
+  <text x="846" y="267" text-anchor="middle" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700">CT + ACS712</text>
+  <rect x="958" y="192" width="180" height="104" rx="16" fill="#1e293b" stroke="#f59e0b"/>
+  <text x="1048" y="236" text-anchor="middle" fill="#fde68a" font-family="Arial, Helvetica, sans-serif" font-size="17">TEMPERATURE</text>
+  <text x="1048" y="267" text-anchor="middle" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700">NTC</text>
+</svg>

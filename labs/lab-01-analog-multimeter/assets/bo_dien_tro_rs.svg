@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="210" viewBox="0 0 720 210">
+  <defs>
+    <style>
+      .wire { stroke: #111; stroke-width: 2.2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .label { font: 16px "Times New Roman", serif; fill: #111; }
+      .bold { font: 700 18px "Times New Roman", serif; fill: #111; }
+      .note { font: 14px "Times New Roman", serif; fill: #333; }
+    </style>
+  </defs>
+  <rect x="20" y="18" width="680" height="158" rx="10" fill="#fbfbf9" stroke="#111" stroke-width="1.2"/>
+  <text x="360" y="46" text-anchor="middle" class="bold">Bo dien tro tao R_s danh dinh 40 kOhm</text>
+  <line x1="82" y1="105" x2="145" y2="105" class="wire"/>
+  <path d="M 145 105 L 160 82 L 175 128 L 190 82 L 205 128 L 220 82 L 235 128 L 250 105" class="wire"/>
+  <line x1="250" y1="105" x2="330" y2="105" class="wire"/>
+  <path d="M 330 105 L 345 82 L 360 128 L 375 82 L 390 128 L 405 82 L 420 128 L 435 105" class="wire"/>
+  <line x1="435" y1="105" x2="620" y2="105" class="wire"/>
+  <circle cx="82" cy="105" r="5" fill="#111"/>
+  <circle cx="620" cy="105" r="5" fill="#111"/>
+  <text x="198" y="74" text-anchor="middle" class="label">39 kOhm</text>
+  <text x="382" y="74" text-anchor="middle" class="label">1 kOhm</text>
+  <text x="352" y="148" text-anchor="middle" class="bold">R_s = R_1 + R_2 = 40 kOhm</text>
+  <text x="360" y="198" text-anchor="middle" class="note">Neu do bang DOM truoc khi lap, thay gia tri thuc do vao bang ket qua.</text>
+</svg>

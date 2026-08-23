@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="190" viewBox="0 0 720 190">
+  <defs>
+    <style>
+      .title { font: 700 18px "Times New Roman", serif; fill: #111; }
+      .label { font: 700 16px "Times New Roman", serif; fill: #111; }
+      .small { font: 14px "Times New Roman", serif; fill: #222; }
+      .axis { stroke: #111; stroke-width: 2; stroke-linecap: round; }
+      .minor { stroke: #111; stroke-width: 1.1; stroke-linecap: round; }
+      .major { stroke: #111; stroke-width: 2; stroke-linecap: round; }
+      .old { stroke: #166534; stroke-width: 3; stroke-linecap: round; }
+      .new { stroke: #b45309; stroke-width: 3; stroke-linecap: round; }
+    </style>
+  </defs>
+
+  <rect x="24" y="18" width="672" height="148" rx="10" fill="#fbfbf9" stroke="#111" stroke-width="1.2"/>
+  <text x="360" y="40" text-anchor="middle" class="title">Thang tuyen tinh 0-10 cua VOM: N tong = 50 khoang chia</text>
+  <line x1="70" y1="72" x2="570" y2="72" class="axis"/>
+  <path class="minor" d="M 80.0 72 L 80.0 56 M 90.0 72 L 90.0 56 M 100.0 72 L 100.0 56 M 110.0 72 L 110.0 56 M 130.0 72 L 130.0 56 M 140.0 72 L 140.0 56 M 150.0 72 L 150.0 56 M 160.0 72 L 160.0 56 M 180.0 72 L 180.0 56 M 190.0 72 L 190.0 56 M 200.0 72 L 200.0 56 M 210.0 72 L 210.0 56 M 230.0 72 L 230.0 56 M 240.0 72 L 240.0 56 M 250.0 72 L 250.0 56 M 260.0 72 L 260.0 56 M 280.0 72 L 280.0 56 M 290.0 72 L 290.0 56 M 300.0 72 L 300.0 56 M 310.0 72 L 310.0 56 M 330.0 72 L 330.0 56 M 340.0 72 L 340.0 56 M 350.0 72 L 350.0 56 M 360.0 72 L 360.0 56 M 380.0 72 L 380.0 56 M 390.0 72 L 390.0 56 M 400.0 72 L 400.0 56 M 410.0 72 L 410.0 56 M 430.0 72 L 430.0 56 M 440.0 72 L 440.0 56 M 450.0 72 L 450.0 56 M 460.0 72 L 460.0 56 M 480.0 72 L 480.0 56 M 490.0 72 L 490.0 56 M 500.0 72 L 500.0 56 M 510.0 72 L 510.0 56 M 530.0 72 L 530.0 56 M 540.0 72 L 540.0 56 M 550.0 72 L 550.0 56 M 560.0 72 L 560.0 56"/>
+  <path class="major" d="M 70.0 72 L 70.0 44 M 120.0 72 L 120.0 44 M 170.0 72 L 170.0 44 M 220.0 72 L 220.0 44 M 270.0 72 L 270.0 44 M 320.0 72 L 320.0 44 M 370.0 72 L 370.0 44 M 420.0 72 L 420.0 44 M 470.0 72 L 470.0 44 M 520.0 72 L 520.0 44 M 570.0 72 L 570.0 44"/>
+  <text x="70.0" y="100" text-anchor="middle" class="label">0</text>
+  <text x="120.0" y="100" text-anchor="middle" class="label">1</text>
+  <text x="170.0" y="100" text-anchor="middle" class="label">2</text>
+  <text x="220.0" y="100" text-anchor="middle" class="label">3</text>
+  <text x="270.0" y="100" text-anchor="middle" class="label">4</text>
+  <text x="320.0" y="100" text-anchor="middle" class="label">5</text>
+  <text x="370.0" y="100" text-anchor="middle" class="label">6</text>
+  <text x="420.0" y="100" text-anchor="middle" class="label">7</text>
+  <text x="470.0" y="100" text-anchor="middle" class="label">8</text>
+  <text x="520.0" y="100" text-anchor="middle" class="label">9</text>
+  <text x="570.0" y="100" text-anchor="middle" class="label">10</text>
+
+  <line x1="320" y1="132" x2="320" y2="74" class="old"/>
+  <line x1="280" y1="126" x2="280" y2="74" class="new"/>
+  <text x="365" y="135" text-anchor="start" class="small">N = 25 vach, thang 10 VDC</text>
+  <text x="365" y="157" text-anchor="start" class="small">N' = 21 vach, thang 12 VDC</text>
+</svg>

@@ -1,0 +1,11 @@
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+build/
+out/
+tmp/
+preview/
+*.log
+*.aux
+*.synctex.gz

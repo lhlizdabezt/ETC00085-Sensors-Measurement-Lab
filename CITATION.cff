@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If this coursework informs your work, cite the repository and the relevant lab report."
+title: "ETC00085 Sensors and Measurement Laboratory"
+type: software
+version: 1.0.0
+date-released: 2026-08-24
+authors:
+  - family-names: Luong
+    given-names: Hai Long
+  - family-names: Nguyen
+    given-names: Tran Gia Huy
+repository-code: "https://github.com/lhlizdabezt/ETC00085-Sensors-Measurement-Lab"
+url: "https://github.com/lhlizdabezt/ETC00085-Sensors-Measurement-Lab/releases/latest"
+license: "LicenseRef-Academic-Portfolio-Notice"

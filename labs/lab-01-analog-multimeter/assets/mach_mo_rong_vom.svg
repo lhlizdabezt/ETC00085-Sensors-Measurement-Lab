@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="250" viewBox="0 0 760 250">
+  <defs>
+    <style>
+      .wire { stroke: #111; stroke-width: 2.2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .thin { stroke: #111; stroke-width: 1.4; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .label { font: 16px "Times New Roman", serif; fill: #111; }
+      .bold { font: 700 17px "Times New Roman", serif; fill: #111; }
+      .note { font: 14px "Times New Roman", serif; fill: #333; }
+    </style>
+  </defs>
+  <rect x="20" y="18" width="720" height="205" rx="10" fill="#fbfbf9" stroke="#111" stroke-width="1.2"/>
+  <text x="380" y="45" text-anchor="middle" class="bold">Mach mo rong tam do dien ap DC bang dien tro shunt noi tiep</text>
+
+  <line x1="110" y1="122" x2="190" y2="122" class="wire"/>
+  <path d="M 190 122 L 205 100 L 220 144 L 235 100 L 250 144 L 265 100 L 280 144 L 295 100 L 310 122" class="wire"/>
+  <line x1="310" y1="122" x2="380" y2="122" class="wire"/>
+  <circle cx="450" cy="122" r="46" fill="#fff" stroke="#111" stroke-width="2"/>
+  <text x="450" y="116" text-anchor="middle" class="bold">VOM</text>
+  <text x="450" y="138" text-anchor="middle" class="label">10 VDC</text>
+  <line x1="496" y1="122" x2="640" y2="122" class="wire"/>
+  <line x1="640" y1="122" x2="640" y2="180" class="wire"/>
+  <line x1="640" y1="180" x2="110" y2="180" class="wire"/>
+  <line x1="110" y1="180" x2="110" y2="122" class="wire"/>
+
+  <line x1="92" y1="108" x2="92" y2="136" class="wire"/>
+  <line x1="82" y1="122" x2="102" y2="122" class="wire"/>
+  <line x1="74" y1="178" x2="106" y2="178" class="wire"/>
+  <text x="52" y="118" text-anchor="middle" class="bold">+</text>
+  <text x="52" y="184" text-anchor="middle" class="bold">-</text>
+  <text x="110" y="205" text-anchor="middle" class="label">Nguon mau 5 V</text>
+
+  <text x="250" y="86" text-anchor="middle" class="bold">R_s = 40 kOhm</text>
+  <text x="450" y="78" text-anchor="middle" class="note">R_in(10 V) = 200 kOhm</text>
+  <text x="250" y="160" text-anchor="middle" class="note">Dien tro phai mac noi tiep voi VOM khi do dien ap</text>
+  <text x="570" y="102" text-anchor="middle" class="note">Que do moi</text>
+  <path d="M 575 106 L 612 119" class="thin"/>
+</svg>
