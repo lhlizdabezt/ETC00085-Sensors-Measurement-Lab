@@ -82,12 +82,12 @@
   row-gutter: 0.08cm,
   [#text(weight: "bold")[Thành viên:]],
   [
-    - #text(weight: "bold")[Họ và tên:] Lương Hải Long, #text(weight: "bold")[Mã số sinh viên:] 22207056
+    - #text(weight: "bold")[Họ và tên:] Lương Hải Long
   ],
 
   [],
   [
-    - #text(weight: "bold")[Họ và tên:] Nguyễn Trần Gia Huy, #text(weight: "bold")[Mã số sinh viên:] 24207118
+    - #text(weight: "bold")[Họ và tên:] Nguyễn Trần Gia Huy
   ],
 )
 

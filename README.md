@@ -11,11 +11,13 @@
 
 # ETC00085 - Sensors and Measurement Laboratory
 
-This repository contains the public portfolio editions for **ETC00085 Thuc hanh Cam bien, do, may do** at the Faculty of Electronics and Telecommunications, VNUHCM - University of Science. The work connects measurement theory to bench instruments, analog circuits, sensors, Arduino sampling and uncertainty-aware interpretation.
+This repository contains the public portfolio editions for **ETC00085 Thuc hanh Cam bien, do, may do** at the Faculty of Electronics and Telecommunications, VNUHCM - University of Science. The experiments cover analog measurement, sensor interfacing, Arduino sampling, and uncertainty in bench readings.
 
-The original reports are in Vietnamese because they are assessed faculty artifacts. Repository guidance, labels and release notes are in US English.
+The reports preserve the Vietnamese text of the assessed work. The repository guide and release notes use American English.
 
 ## Laboratory index
+
+The [latest release](https://github.com/lhlizdabezt/ETC00085-Sensors-Measurement-Lab/releases/latest) bundles the nine rebuilt reports, their Typst sources, and the Arduino sketches.
 
 | Lab | Topic | Report | Source and code |
 |---:|---|---|---|
@@ -45,14 +47,14 @@ The original reports are in Vietnamese because they are assessed faculty artifac
 The meter sensitivity is 20 kΩ/V, so its input resistance on the 10 V DC range is 200 kΩ. Lab 1 places a 40 kΩ multiplier resistor in series. The resulting reading conversion factor is 1.20, giving a nominal full-scale input of 12 V. The [lab report](labs/lab-01-analog-multimeter/report.pdf) records the bench check at 5 V.
 
 
-## Privacy-preserving public edition
+## Public report editions
 
 The in-class evidence photographs deliberately showed physical student identity cards. Publishing those originals would expose birth dates, portraits and barcodes. This repository therefore:
 
 - excludes all raw raster evidence photographs;
 - replaces each referenced photograph with a clear notice during Typst compilation;
-- retains safe vector diagrams, calculations, code, captions, names and academic attribution;
-- ships only the recompiled public PDFs.
+- retains vector diagrams, calculations, code, captions, and author names;
+- omits institutional student numbers from the reports and their editable source.
 
 The original private course submissions remain outside the repository. See [NOTICE.md](NOTICE.md).
 
@@ -64,7 +66,7 @@ Install [Typst](https://typst.app/open-source/), clone the repository and compil
 git clone https://github.com/lhlizdabezt/ETC00085-Sensors-Measurement-Lab.git
 cd ETC00085-Sensors-Measurement-Lab
 typst compile --root . labs/lab-07-ntc-temperature-compensation/report.typ \
-  labs/lab-07-ntc-temperature-compensation/report.pdf
+  lab-07-rebuilt.pdf
 ```
 
 `public-image.typ` implements the public-edition policy. Safe SVG diagrams render normally; raster-image calls render a privacy placeholder. Some reports use Typst preview packages and require network access the first time they compile.
@@ -91,22 +93,22 @@ The available sketches cover secondary-voltage measurement, RMS/apparent-power a
 
 ## Authors and course context
 
-- **Luong Hai Long** - 22207056
-- **Nguyen Tran Gia Huy** - 24207118
+- **Luong Hai Long**
+- **Nguyen Tran Gia Huy**
 - **Instructor:** Le Trung Khanh, M.Sc.
 - **Class:** 24DTV_DK1A, Group 01
 
 ## Frequently asked questions
 
 **Are these reports an answer key?**  
-No. They document one group’s measurements, assumptions and apparatus. Values must be reproduced on the reader’s own setup.
+The reports document one group’s measurements, assumptions, and apparatus. Compare the results with measurements from your setup.
 
 **Why are the photographs missing?**  
-Their technical context remains in the captions, but the images also contain identity cards. Privacy takes priority in the public repository.
+The original photographs contain student identity cards. The public editions preserve the captions and replace the photos with notices.
 
 **Can I reuse the code directly?**  
 Use it as an academic reference. Check the board, voltage reference, ADC resolution, pin mapping and calibration constants first.
 
 ## Contact
 
-**Luong Hai Long** - [GitHub](https://github.com/lhlizdabezt) - [LinkedIn](https://www.linkedin.com/in/lhlizdabezt) - [22207056@student.hcmus.edu.vn](mailto:22207056@student.hcmus.edu.vn)
+**Luong Hai Long** - [GitHub](https://github.com/lhlizdabezt) - [LinkedIn](https://www.linkedin.com/in/lhlizdabezt) - [Work email](mailto:luonghailong.work@gmail.com)

@@ -89,9 +89,9 @@
   columns: (1.9cm, 1fr),
   row-gutter: 0.06cm,
   [#text(weight: "bold")[Thành viên:]],
-  [- #text(weight: "bold")[Lương Hải Long] - MSSV: 22207056],
+  [- #text(weight: "bold")[Lương Hải Long]],
 
-  [], [- #text(weight: "bold")[Nguyễn Trần Gia Huy] - MSSV: 24207118],
+  [], [- #text(weight: "bold")[Nguyễn Trần Gia Huy]],
 )
 
 #v(0.14cm)
