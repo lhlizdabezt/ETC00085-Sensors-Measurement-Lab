@@ -38,6 +38,13 @@ The original reports are in Vietnamese because they are assessed faculty artifac
 | AC measurement | Current transformer and RMS processing | Waveform sampling, RMS definition and apparent power |
 | Integrated sensing | ACS712 and NTC | Offset, ADC resolution, temperature dependence and propagated uncertainty |
 
+## Example measurement circuit
+
+![A 40 kOhm series resistor connects a DC source to the 10 V range of an analog voltmeter with a 200 kOhm input](assets/multimeter-range-extension.svg)
+
+The meter sensitivity is 20 kΩ/V, so its input resistance on the 10 V DC range is 200 kΩ. Lab 1 places a 40 kΩ multiplier resistor in series. The resulting reading conversion factor is 1.20, giving a nominal full-scale input of 12 V. The [lab report](labs/lab-01-analog-multimeter/report.pdf) records the bench check at 5 V.
+
+
 ## Privacy-preserving public edition
 
 The in-class evidence photographs deliberately showed physical student identity cards. Publishing those originals would expose birth dates, portraits and barcodes. This repository therefore:
