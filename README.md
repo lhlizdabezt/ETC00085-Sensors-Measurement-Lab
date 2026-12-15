@@ -9,11 +9,17 @@
   <img src="https://img.shields.io/badge/typesetting-Typst-f59e0b?style=flat-square" alt="Typst reports" />
 </p>
 
-# ETC00085 - Sensors and Measurement Laboratory
+# ETC00085 | Sensors and Measurement Laboratory
 
-This repository contains the public portfolio editions for **ETC00085 Thuc hanh Cam bien, do, may do** at the Faculty of Electronics and Telecommunications, VNUHCM - University of Science. The experiments cover analog measurement, sensor interfacing, Arduino sampling, and uncertainty in bench readings.
+Our two-person team measured voltage, current, light, and temperature at the University of Science, Vietnam National University Ho Chi Minh City. The nine lab reports retain the original course language. An [English measurement note](checks/measurement-note.pdf) explains the current transformer and Hall sensor calculations.
 
-The reports preserve the Vietnamese text of the assessed work. The repository guide and release notes use American English.
+## From a current sample to a power estimate
+
+The [Lab 5B sketch](labs/lab-05b-rms-and-apparent-power/Arduino_RMS_CongSuat/Arduino_RMS_CongSuat.ino) subtracts the offset channel and calculates RMS current over 2,024 sample pairs. Multiplying by an assumed 220 V gives estimated apparent power. Read the original report's 12.653 figure as **12.653 VA**. Its watt label would require a power factor of one.
+
+![The expected 13.60 mV Hall output change spans just over three ADC steps](checks/adc-resolution.png)
+
+In Lab 7, the nominal 68 Ω load draws 73.53 mA at 5 V. At 22.74 °C the expected Hall voltage change spans only 3.06 ADC steps. The [desktop tests](checks/) exercise the original temperature calculation and the revised RMS sketch with synthetic samples.
 
 ## Laboratory index
 
@@ -49,12 +55,12 @@ The meter sensitivity is 20 kΩ/V, so its input resistance on the 10 V DC range 
 
 ## Public report editions
 
-The in-class evidence photographs deliberately showed physical student identity cards. Publishing those originals would expose birth dates, portraits and barcodes. This repository therefore:
+The original bench photographs include student ID cards. The public reports protect the students’ privacy in four ways.
 
-- excludes all raw raster evidence photographs;
-- replaces each referenced photograph with a clear notice during Typst compilation;
-- retains vector diagrams, calculations, code, captions, and author names;
-- omits institutional student numbers from the reports and their editable source.
+- They omit the original photographs.
+- Typst inserts a notice at each photo location.
+- The diagrams, calculations, code, captions, and author names remain.
+- Student ID numbers are absent from both the reports and the editable sources.
 
 The original private course submissions remain outside the repository. See [NOTICE.md](NOTICE.md).
 
@@ -73,7 +79,7 @@ typst compile --root . labs/lab-07-ntc-temperature-compensation/report.typ \
 
 ## Run the Arduino sketches
 
-1. Open the required `.ino` file in Arduino IDE.
+1. Open each sketch separately in Arduino IDE. For Lab 7, put each `.ino` file in its own folder named after the file without the extension. The two programs each define `setup()` and `loop()`.
 2. Select the board used in the report, normally Arduino Nano for the laboratory measurements.
 3. Check the analog reference, ADC width, sensor supply and serial baud rate against the report before uploading.
 4. Record instrument range, resolution, sensor offset and calibration conditions with every result.

@@ -1,43 +1,44 @@
-#include <math.h> // Thư viện dùng hàm sqrt().
+// Lab 5B. Estimate apparent power from the current transformer and nominal voltage.
+#include <math.h>
 
-#define VREF 5.06f // Điện áp AVcc đo thực tế, đơn vị V.
+const float VREF = 5.06f;
+const int PIN_SIGNAL = A0;
+const int PIN_OFFSET = A1;
+const int N = 2024;
+const float BURDEN_OHMS = 1000.0f;
+const float CURRENT_RATIO = 1000.0f;
+const float NOMINAL_RMS_V = 220.0f;
 
-const int PIN_SIGNAL = A0; // A0: tín hiệu CT cộng điện áp offset.
-const int PIN_OFFSET = A1; // A1: chỉ chứa điện áp offset.
-const int N = 2024; // Số mẫu của một cửa sổ RMS.
-const float RL = 1000.0f; // Điện trở gánh RL = 1 kΩ.
-const float KCT = 1000.0f; // Tỷ số dòng CT: 5 A/5 mA.
-const float U = 220.0f; // Điện áp hiệu dụng của tải, đơn vị V.
-
-double sumIs2 = 0.0; // Tổng bình phương dòng điện thứ cấp.
-int n = 0; // Số mẫu đã tích lũy.
+double sumIs2 = 0.0;
+int n = 0;
 
 void setup() {
-  Serial.begin(115200); // Mở Serial Monitor ở tốc độ 115200 baud.
-  analogReference(DEFAULT); // Dùng AVcc làm điện áp tham chiếu ADC.
-} // Kết thúc phần khởi tạo.
+  Serial.begin(115200);
+  analogReference(DEFAULT);
+}
 
 void loop() {
-  int Xn = analogRead(PIN_SIGNAL) - analogRead(PIN_OFFSET); // Khử offset.
-  float vol = VREF * ((float)Xn / 1024.0f); // Điện áp thứ cấp.
-  float Is = vol / RL; // Dòng tức thời phía thứ cấp.
+  const int signal = analogRead(PIN_SIGNAL);
+  const int offset = analogRead(PIN_OFFSET);
+  const float volts = VREF * ((signal - offset) / 1024.0f);
+  const float secondary = volts / BURDEN_OHMS;
+  sumIs2 += (double)secondary * secondary;
+  ++n;
+  if (n < N) {
+    return;
+  }
 
-  sumIs2 += (double)Is * Is; // Cộng bình phương để triệt dấu.
-  n++; // Tăng số mẫu đã lấy.
+  const float secondaryRms = (float)sqrt(sumIs2 / N);
+  const float primaryRms = secondaryRms * CURRENT_RATIO;
+  // Real power would require synchronized voltage data or the true power factor.
+  const float apparentVA = NOMINAL_RMS_V * primaryRms;
+  Serial.print("Is_RMS(mA)=");
+  Serial.print(secondaryRms * 1000.0f, 3);
+  Serial.print("; Ip_RMS(A)=");
+  Serial.print(primaryRms, 4);
+  Serial.print("; S_est(VA)=");
+  Serial.println(apparentVA, 3);
 
-  if (n >= N) { // Chỉ tính khi đã lấy đủ 2024 mẫu.
-    float IsRMS = (float)sqrt(sumIs2 / (double)N); // RMS thứ cấp.
-    float IpRMS = IsRMS * KCT; // RMS sơ cấp.
-    float S = U * IpRMS; // Tính công suất P theo giáo trình, đơn vị W.
-
-    Serial.print("Is_RMS(mA)="); // In nhãn dòng RMS thứ cấp.
-    Serial.print(IsRMS * 1000.0f, 3); // In dòng thứ cấp theo mA.
-    Serial.print("; Ip_RMS(A)="); // In nhãn dòng RMS sơ cấp.
-    Serial.print(IpRMS, 4); // In dòng sơ cấp theo A.
-    Serial.print("; P(Watt)="); // In nhãn công suất theo W.
-    Serial.println(S, 3); // In công suất và kết thúc dòng.
-
-    sumIs2 = 0.0; // Xóa dữ liệu cửa sổ cũ.
-    n = 0; // Bắt đầu cửa sổ 2024 mẫu mới.
-  } // Kết thúc khối xử lý khi đủ mẫu.
-} // Kết thúc một lượt lấy mẫu.
+  sumIs2 = 0.0;
+  n = 0;
+}
