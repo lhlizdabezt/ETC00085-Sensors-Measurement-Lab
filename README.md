@@ -46,11 +46,15 @@ The [latest release](https://github.com/lhlizdabezt/ETC00085-Sensors-Measurement
 | AC measurement | Current transformer and RMS processing | Waveform sampling, RMS definition and apparent power |
 | Integrated sensing | ACS712 and NTC | Offset, ADC resolution, temperature dependence and propagated uncertainty |
 
-## Example measurement circuit
+## Extending the 10 V range to 12 V
 
 ![A 40 kOhm series resistor connects a DC source to the 10 V range of an analog voltmeter with a 200 kOhm input](assets/multimeter-range-extension.svg)
 
-The meter sensitivity is 20 kΩ/V, so its input resistance on the 10 V DC range is 200 kΩ. Lab 1 places a 40 kΩ multiplier resistor in series. The resulting reading conversion factor is 1.20, giving a nominal full-scale input of 12 V. The [lab report](labs/lab-01-analog-multimeter/report.pdf) records the bench check at 5 V.
+The meter sensitivity is 20 kΩ/V, so its input resistance on the 10 V DC range is 200 kΩ. The [39 kΩ and 1 kΩ resistors](labs/lab-01-analog-multimeter/assets/bo_dien_tro_rs.svg) in series raise the total to 240 kΩ. The same 50 µA full-scale current now corresponds to 12 V.
+
+![At 5.00 V the predicted pointer position changes from 25.00 divisions to 20.83 divisions on a 50-division scale.](labs/lab-01-analog-multimeter/assets/vom_scale.svg)
+
+The [5.00 V example](labs/lab-01-analog-multimeter/assets/mach_mo_rong_vom.svg) predicts the ideal deflection. The [team’s bench result](labs/lab-01-analog-multimeter/report.pdf) was 4.60 V on the extended range, a signed error of −8.00% relative to the supply setting. The team did not test the 12 V endpoint.
 
 
 ## Public report editions

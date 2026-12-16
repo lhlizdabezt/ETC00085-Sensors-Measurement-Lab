@@ -1,23 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="720" height="210" viewBox="0 0 720 210">
-  <defs>
-    <style>
-      .wire { stroke: #111; stroke-width: 2.2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
-      .label { font: 16px "Times New Roman", serif; fill: #111; }
-      .bold { font: 700 18px "Times New Roman", serif; fill: #111; }
-      .note { font: 14px "Times New Roman", serif; fill: #333; }
-    </style>
-  </defs>
-  <rect x="20" y="18" width="680" height="158" rx="10" fill="#fbfbf9" stroke="#111" stroke-width="1.2"/>
-  <text x="360" y="46" text-anchor="middle" class="bold">Bo dien tro tao R_s danh dinh 40 kOhm</text>
-  <line x1="82" y1="105" x2="145" y2="105" class="wire"/>
-  <path d="M 145 105 L 160 82 L 175 128 L 190 82 L 205 128 L 220 82 L 235 128 L 250 105" class="wire"/>
-  <line x1="250" y1="105" x2="330" y2="105" class="wire"/>
-  <path d="M 330 105 L 345 82 L 360 128 L 375 82 L 390 128 L 405 82 L 420 128 L 435 105" class="wire"/>
-  <line x1="435" y1="105" x2="620" y2="105" class="wire"/>
-  <circle cx="82" cy="105" r="5" fill="#111"/>
-  <circle cx="620" cy="105" r="5" fill="#111"/>
-  <text x="198" y="74" text-anchor="middle" class="label">39 kOhm</text>
-  <text x="382" y="74" text-anchor="middle" class="label">1 kOhm</text>
-  <text x="352" y="148" text-anchor="middle" class="bold">R_s = R_1 + R_2 = 40 kOhm</text>
-  <text x="360" y="198" text-anchor="middle" class="note">Neu do bang DOM truoc khi lap, thay gia tri thuc do vao bang ket qua.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 330" width="960" height="330" role="img" aria-labelledby="title desc">
+  <title id="title">Series multiplier</title>
+  <desc id="desc">A 39 kilohm and a 1 kilohm resistor in series give 40 kilohms nominally.</desc>
+  <style>
+    text { font-family: Arial, sans-serif; fill: #152a3c; }
+    .number { font-family: Consolas, monospace; font-weight: bold; }
+    .key { fill: #a1dfcc; font-weight: bold; }
+  </style>
+  <rect width="960" height="330" rx="16" fill="#f5f8fb"/>
+  <text x="50" y="54" font-size="31" text-anchor="start" font-weight="bold">Two resistors in series</text>
+  <text x="50" y="91" font-size="21" text-anchor="start">The same current flows through both components.</text>
+  <g fill="none" stroke="#234156" stroke-width="4" stroke-linejoin="round">
+    <path d="M100 192 H210 l14 -22 28 44 28 -44 28 44 28 -44 28 44 14 -22 H582 l14 -22 28 44 28 -44 28 44 28 -44 28 44 14 -22 H860"/>
+    <circle cx="100" cy="192" r="7" fill="#fff"/>
+    <circle cx="860" cy="192" r="7" fill="#fff"/>
+  </g>
+  <text x="294" y="148" font-size="24" text-anchor="middle" font-weight="bold">39 kOhm</text>
+  <text x="666" y="148" font-size="24" text-anchor="middle" font-weight="bold">1 kOhm</text>
+  <rect x="48" y="250" width="864" height="50" rx="10" fill="#d8e8f1"/>
+  <text x="480" y="283" font-size="22" text-anchor="middle" font-weight="bold">Nominal series resistance = 39 kOhm + 1 kOhm = 40 kOhm</text>
 </svg>
